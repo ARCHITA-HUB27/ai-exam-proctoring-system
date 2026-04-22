@@ -1,4 +1,4 @@
-# 🧠 AI-Based Online Exam Proctoring System
+# 🧠 ProctorAI – AI-Based Exam Monitoring System
 
 This is a real-time AI-powered exam monitoring system built using Python, OpenCV, MediaPipe, and YOLOv8.
 
